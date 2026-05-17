@@ -1,4 +1,4 @@
-Welcome to the Parcial_III wiki!
+Bienvenido a la documentación del Parcial III de Programación
 
 Ejercicio 1 - Clasificación de Paquetes
 
