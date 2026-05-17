@@ -96,7 +96,6 @@ print()
 Permite separar visualmente cada palabra procesada.
 
 ---
-
 Código fuente
 
 # Ejercicio 5 Parcial 3
@@ -116,7 +115,6 @@ for palabra in invertido:
     print()
 
 #MaWhySha
-
 ---
 
 Ejemplo de ejecución
