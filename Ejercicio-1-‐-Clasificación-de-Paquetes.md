@@ -1,7 +1,5 @@
 Bienvenido a la documentación del Parcial III de Programación
 
-Ejercicio 1 - Clasificación de Paquetes
-
 Objetivo
 
 Desarrollar un sistema de clasificación de paquetes para una empresa de envíos utilizando validación de datos, slicing y operador ternario en Python.
